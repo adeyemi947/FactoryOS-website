@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FACTORYOS.COM — FactoryOS | 5,000 Products</title>
+<style>
+body{margin:0;font-family:Arial;background:#0b0b10;color:#fff}
+.top{display:flex;gap:10px;padding:14px;background:#111;align-items:center}
+.logo{font-weight:900;font-size:22px}.logo span{color:#f5c518}
+.top input{flex:1;padding:10px;border-radius:8px}
+button{padding:10px 16px;border:0;border-radius:8px;background:#f5c518;font-weight:700;cursor:pointer}
+button:active{transform:scale(0.97)}
+.banner{background:#f5c518;color:#000;text-align:center;padding:8px;font-weight:700}
+.hero{padding:40px;text-align:center}.hero h1{font-size:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:20px}
+.card{background:#1c1c26;padding:16px;border-radius:12px}
+.split,.seller{padding:20px;max-width:900px;margin:20px auto;background:#1c1c26;border-radius:12px}
+.seller button{margin:5px}
+footer{background:#111;padding:30px;text-align:center;position:relative;z-index:10}
+footer a, footer span.link{color:#f5c518;cursor:pointer;text-decoration:underline;margin:0 8px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);align-items:center;justify-content:center;z-index:999}
+.modal .box{background:#fff;color:#000;padding:22px;border-radius:12px;width:92%;max-width:460px;max-height:85vh;overflow:auto}
+.modal input{width:100%;padding:10px;margin:6px 0;box-sizing:border-box}
+</style></head><body>
+
+<div class="top"><div class="logo">FACTORY<span>OS</span>.COM</div><input placeholder="Search 5,000 products..."><button onclick="alert('Become a Seller: 1. Create Paystack Subaccount with YOUR bank + BVN 2. Pick V16 3. FactoryOS posts 10 products')">Become a Seller</button></div>
+<div class="banner">Paystack Secured | 5,000 Products | 500 Stores | T+1: 90% Day 2 + 10% Reserve 7 days (Held by Paystack)</div>
+
+<div class="hero"><h1>Buy a Blueprint. Own a Store.<br>Get Paid to YOUR Account.</h1>
+<p>FactoryOS by Exousia Partners Contracting Nigeria Limited. FactoryOS never holds seller money — Paystack splits it at checkout.</p>
+<button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop Products</button></div>
+
+<div class="split"><h2>How Money Flows — Paystack Split</h2><p>Buyer pays $1,000 → Paystack Split → HQ 30% $300 to PROVIDUS 9608194562 | Seller 70% $700 to Seller Personal Account.</p><p>With Affiliate: Seller $250, L1 $300, L2 $100, L3 $50.</p><p><b>10% Reserve: Held by Paystack, NOT by FactoryOS.</b></p></div>
+
+<div id="shop"><div class="grid" id="products"></div></div>
+
+<!-- SELLER DASHBOARD — BOTTOM SECTION — NOW CLICKABLE -->
+<div class="seller" id="sellerDash">
+<h2>Seller Dashboard — Ada Dog Training Store</h2>
+<p>Balance: <b>$700 pending T+1</b> | Estimated payout: Tomorrow, 10:00am WAT</p>
+<table style="width:100%;text-align:left"><tr><th>Order</th><th>Item</th><th>Split</th><th>Payout To</th></tr>
+<tr><td>#1001</td><td>Dog Training Blueprint</td><td>HQ $300 / Seller $700</td><td>GTB ****1234 • Personal Account</td></tr></table>
+<br>
+<button onclick="openPopup('My Store','Your store is live at factoryos.com/store/ada — 10 products, 5,000 visitors this month. Share link: factoryos.com/store/ada')">My Store</button>
+<button onclick="openPopup('My Products','You have 10 products: Blueprint $1,000, Course $100, T-Shirt $30, Order Bump $20, OTO1 $200, OTO2 $500, Downsell $50/$100, Subscription $30/mo, Bundle. All posted by FactoryOS.')">&nbsp;My Products&nbsp;</button>
+<button onclick="openPopup('My Payouts','Payout #1001: $700 to GTB ****1234 (Your Personal Account) — Status: Pending T+1. 10% Reserve $100 held by Paystack, releases in 7 days. FactoryOS does NOT hold your money.')">&nbsp;My Payouts&nbsp;</button>
+</div>
+
+<!-- FOOTER — NOW CLICKABLE -->
+<footer>
+<p>Owned by Exousia Partners Contracting Nigeria Limited — Fourth Floor, Mulliner Towers, Alfred Rewane Street, Ikoyi, Lagos + 8 The Green, Dover, DE 19901, USA</p>
+<p>Contact: <span class="link" onclick="openPopup('Contact Us','Email: adeyemiolatayomichaelng@gmail.com\nPhone: +2349050883301\nAddress: Ikoyi, Lagos + Dover, DE')">adeyemiolatayomichaelng@gmail.com</span> | <span class="link" onclick="openPopup('Contact Us','Phone: +2349050883301\nWhatsApp: +2349050883301\nEmail: adeyemiolatayomichaelng@gmail.com')">+2349050883301</span></p>
+<p>
+<span class="link" onclick="openPopup('Refund Policy','REFUND POLICY\nT-Shirt: 7 days\nCourse: 14 days\nBlueprint: 30 days\nSubscription: 7 days\n\nRefund is separate from Paystack 10% reserve hold. Reserve is held by Paystack for 7 days and released by Paystack.')">Refund Policy</span> •
+<span class="link" onclick="openPopup('Terms of Service','TERMS\nFactoryOS is a product of Exousia Partners Contracting Nigeria Limited. Sellers are paid to their personal accounts via Paystack Split. FactoryOS never holds seller funds. 30% HQ / 70% Seller.')">Terms of Service</span> •
+<span class="link" onclick="openPopup('Privacy Policy','PRIVACY\nWe only use your email to send download links and receipts. We do not sell your data. Payment is processed by Paystack.')">Privacy Policy</span> •
+<span class="link" onclick="openPopup('Support','Support: adeyemiolatayomichaelng@gmail.com | +2349050883301. We reply within 24 hours.')">Support</span>
+</p>
+<p>Payment: Secured by Paystack | © 2026 FactoryOS</p>
+</footer>
+
+<!-- POPUP FOR ALL BOTTOM BUTTONS -->
+<div id="popup" class="modal"><div class="box"><h3 id="popTitle">Title</h3><p id="popText" style="white-space:pre-line"></p><button onclick="closePopup()">Close</button></div></div>
+
+<!-- CHECKOUT POPUP -->
+<div id="checkout" class="modal"><div class="box"><h3 id="ckTitle">Checkout</h3><p id="ckSplit"></p><input id="buyerEmail" placeholder="Buyer email e.g. you@gmail.com"><button onclick="payNow()">Pay with Paystack</button><button onclick="closeCheckout()">Close</button><p id="payResult"></p></div></div>
+
+<script>
+const P=[{n:"Dog Training Blueprint",p:1000,e:"🐕"},{n:"Finance Blueprint",p:1000,e:"💰"},{n:"Fitness Course",p:100,e:"🏋️"},{n:"Dog T-Shirt",p:30,e:"👕"},{n:"Finance Course",p:100,e:"📈"},{n:"Fitness Blueprint",p:1000,e:"🔥"}];
+let current=null;
+function render(){document.getElementById('products').innerHTML=P.map((x,i)=>`<div class="card"><div style="font-size:40px">${x.e}</div><h3>${x.n}</h3><b>$${x.p}</b><br><br><button onclick="buyNow(${i})">Buy Now — Paystack</button></div>`).join('')}
+function buyNow(i){current=P[i];document.getElementById('ckTitle').innerText="Checkout — "+current.n;document.getElementById('ckSplit').innerText="Price $"+current.p+" — Split: HQ 30% $"+Math.round(current.p*0.3)+" to PROVIDUS 9608194562 | Seller 70% $"+(current.p-Math.round(current.p*0.3))+" to Seller Personal Account. 10% Reserve held by Paystack 7 days.";document.getElementById('checkout').style.display='flex'}
+function closeCheckout(){document.getElementById('checkout').style.display='none'}
+function payNow(){let e=document.getElementById('buyerEmail').value;if(!e||!e.includes('@')){alert("Enter valid email");return}document.getElementById('payResult').innerText="In LIVE mode this opens Paystack Checkout. Split will be: HQ $"+Math.round(current.p*0.3)+" / Seller $"+(current.p-Math.round(current.p*0.3))+". Reserve held by Paystack."}
+function openPopup(t,txt){document.getElementById('popTitle').innerText=t;document.getElementById('popText').innerText=txt;document.getElementById('popup').style.display='flex'}
+function closePopup(){document.getElementById('popup').style.display='none'}
+// Close popup when you click outside the box
+document.getElementById('popup').addEventListener('click',function(e){if(e.target.id==='popup') closePopup()});
+document.getElementById('checkout').addEventListener('click',function(e){if(e.target.id==='checkout') closeCheckout()});
+render();
+console.log("FactoryOS bottom buttons loaded OK");
+</script></body></html>
